@@ -1,0 +1,6 @@
+{
+  "name": "Zen Particle Sandbox",
+  "description": "An interactive, stress-relieving particle physics sandbox with dynamic color shifting, fluid mouse interaction forces, ambient soundscapes, and meditation breath modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

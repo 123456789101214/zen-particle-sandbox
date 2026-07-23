@@ -1,0 +1,155 @@
+import { Preset } from '../types/particle';
+
+export const PRESETS: Preset[] = [
+  {
+    id: 'serenity-flow',
+    name: 'Serenity Stardust',
+    description: 'Silky flowing particles drifting with gentle magnetic attraction',
+    iconName: 'Sparkles',
+    tool: 'attract',
+    config: {
+      particleCount: 2500,
+      gravityX: 0,
+      gravityY: 0,
+      friction: 0.985,
+      maxSpeed: 8,
+      trailAlpha: 0.15,
+      particleSize: 2.2,
+      forceRadius: 180,
+      forceStrength: 1.2,
+      colorMode: 'palette',
+      paletteId: 'aurora',
+      connectLines: false,
+      glowEffect: true,
+      bounceEdges: false,
+      turbulence: 0.2,
+      breathMode: false
+    }
+  },
+  {
+    id: 'cosmic-vortex',
+    name: 'Cosmic Vortex',
+    description: 'Swirling galaxy starfield orbiting around cursor gravity',
+    iconName: 'Orbit',
+    tool: 'vortex',
+    config: {
+      particleCount: 3500,
+      gravityX: 0,
+      gravityY: 0,
+      friction: 0.992,
+      maxSpeed: 12,
+      trailAlpha: 0.1,
+      particleSize: 1.8,
+      forceRadius: 220,
+      forceStrength: 2.0,
+      colorMode: 'velocity',
+      paletteId: 'ocean',
+      connectLines: false,
+      glowEffect: true,
+      bounceEdges: false,
+      turbulence: 0.1,
+      breathMode: false
+    }
+  },
+  {
+    id: 'sakura-breeze',
+    name: 'Sakura Breeze',
+    description: 'Soft cherry blossom petals dancing gently in warm spring wind',
+    iconName: 'Flower2',
+    tool: 'repel',
+    config: {
+      particleCount: 1800,
+      gravityX: 0.05,
+      gravityY: 0.15,
+      friction: 0.98,
+      maxSpeed: 6,
+      trailAlpha: 0.2,
+      particleSize: 3.0,
+      forceRadius: 150,
+      forceStrength: 1.5,
+      colorMode: 'palette',
+      paletteId: 'sakura',
+      connectLines: false,
+      glowEffect: true,
+      bounceEdges: false,
+      turbulence: 0.4,
+      breathMode: false
+    }
+  },
+  {
+    id: 'quantum-mesh',
+    name: 'Quantum Web',
+    description: 'Interconnected glowing constellation web forming sacred geometric nodes',
+    iconName: 'Network',
+    tool: 'attract',
+    config: {
+      particleCount: 350, // lower particle count for smooth distance checks
+      gravityX: 0,
+      gravityY: 0,
+      friction: 0.99,
+      maxSpeed: 4,
+      trailAlpha: 0.35,
+      particleSize: 2.5,
+      forceRadius: 200,
+      forceStrength: 0.8,
+      colorMode: 'rainbow',
+      paletteId: 'moonlight',
+      connectLines: true,
+      maxConnectDistance: 80,
+      glowEffect: true,
+      bounceEdges: true,
+      turbulence: 0.1,
+      breathMode: false
+    }
+  },
+  {
+    id: 'zen-sand',
+    name: 'Hourglass Sand',
+    description: 'Soothing granular sand falling and piling under tactile mouse forces',
+    iconName: 'Hourglass',
+    tool: 'spawn',
+    config: {
+      particleCount: 3000,
+      gravityX: 0,
+      gravityY: 0.4,
+      friction: 0.96,
+      maxSpeed: 10,
+      trailAlpha: 0.4,
+      particleSize: 2.0,
+      forceRadius: 120,
+      forceStrength: 2.5,
+      colorMode: 'palette',
+      paletteId: 'zen-gold',
+      connectLines: false,
+      glowEffect: false,
+      bounceEdges: true,
+      turbulence: 0.0,
+      breathMode: false
+    }
+  },
+  {
+    id: 'breath-meditation',
+    name: 'Pranayama Breath',
+    description: 'Pulsing rhythmic particle wave synced with deep inhale/exhale meditation',
+    iconName: 'HeartPulse',
+    tool: 'attract',
+    config: {
+      particleCount: 2000,
+      gravityX: 0,
+      gravityY: 0,
+      friction: 0.98,
+      maxSpeed: 5,
+      trailAlpha: 0.12,
+      particleSize: 2.4,
+      forceRadius: 250,
+      forceStrength: 1.0,
+      colorMode: 'distance',
+      paletteId: 'moonlight',
+      connectLines: false,
+      glowEffect: true,
+      bounceEdges: false,
+      turbulence: 0.15,
+      breathMode: true
+    }
+  }
+];
